@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Free",
+    "price": 0,
+    "term": "",
+    "available": true,
+    "features": [
+      "One full-length mock exam",
+      "An original question sampler",
+      "Basic progress statistics"
+    ]
+  },
+  {
+    "name": "Monthly",
+    "price": 9.99,
+    "term": "/ month",
+    "available": false,
+    "features": [
+      "All mock exams and practice questions",
+      "Detailed explanations",
+      "Advanced study analytics"
+    ]
+  },
+  {
+    "name": "Season Pass",
+    "price": 24.99,
+    "term": "/ season",
+    "available": false,
+    "features": [
+      "Everything in Monthly",
+      "Access until the season closes",
+      "One payment for the season"
+    ]
+  }
+]

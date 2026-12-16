@@ -1,0 +1,1456 @@
+{
+  "sourceUrl": "https://cisiaonline.it/en/cent/cent-s/structure-and-syllabus",
+  "verifiedOn": "2026-11-25",
+  "contentSource": "CENT.GG original educational demonstration materials",
+  "rights": "Original questions, passages, illustrations and explanations created for CENT.GG. CISIA is the reference for the syllabus and exam structure.",
+  "subjects": [
+    {
+      "id": "reading",
+      "name": "Reading and comprehension",
+      "shortName": "Reading",
+      "minutes": 30,
+      "questions": [
+        {
+          "id": "reading-01",
+          "topic": "Character and motivation",
+          "level": "Easy",
+          "prompt": "What best explains Ana’s choice of workbench?",
+          "stimulus": "The workshop had a new workbench in its centre, bright enough to reflect the windows. Everyone admired it. When a clock needed mending, however, Ana carried it to the old bench by the door. A shallow groove in that bench kept tiny screws from rolling away. The groove had begun as a scratch, and years of use had made it exactly the right depth.",
+          "options": [
+            "She wants visitors to admire the new bench.",
+            "A feature of the older surface helps her work.",
+            "The clock is too heavy to carry into the centre.",
+            "She is responsible for repairing the groove.",
+            "The reflection shows her how to fit the clock."
+          ],
+          "correct": 1,
+          "explanation": "The worn groove holds small screws in place, a practical advantage when repairing a clock."
+        },
+        {
+          "id": "reading-02",
+          "topic": "Inference",
+          "level": "Medium",
+          "prompt": "Which idea does the history of the groove develop?",
+          "stimulus": "The workshop had a new workbench in its centre, bright enough to reflect the windows. Everyone admired it. When a clock needed mending, however, Ana carried it to the old bench by the door. A shallow groove in that bench kept tiny screws from rolling away. The groove had begun as a scratch, and years of use had made it exactly the right depth.",
+          "options": [
+            "Equipment should be chosen for its appearance.",
+            "Craft workers avoid well-made tools.",
+            "Repairs always leave an object less valuable.",
+            "A workshop is most efficient when all its benches match.",
+            "A useful feature can emerge through repeated use."
+          ],
+          "correct": 4,
+          "explanation": "A scratch gradually became a useful channel. The passage links its value to years of use rather than a deliberate design."
+        },
+        {
+          "id": "reading-03",
+          "topic": "Evidence and viewpoint",
+          "level": "Medium",
+          "prompt": "Whose views are least likely to appear in the passenger survey?",
+          "stimulus": "Last winter, the town moved its evening bus stop from the square to the station entrance. In a survey conducted at the new stop, most passengers welcomed the shorter walk from the train. Several shopkeepers in the square told the local paper that they now saw fewer customers after six. The council has agreed to count pedestrians at both sites before deciding whether to keep the change.",
+          "options": [
+            "People able to answer a question at the new stop",
+            "Passengers who stopped taking the bus after the move",
+            "Evening passengers waiting by the station",
+            "Passengers who liked the shorter walk",
+            "Travellers transferring from the train"
+          ],
+          "correct": 1,
+          "explanation": "The survey was conducted at the relocated stop. Former passengers who now avoid it were unlikely to be present."
+        },
+        {
+          "id": "reading-04",
+          "topic": "Purpose and detail",
+          "level": "Easy",
+          "prompt": "Why does the council plan to count pedestrians?",
+          "stimulus": "Last winter, the town moved its evening bus stop from the square to the station entrance. In a survey conducted at the new stop, most passengers welcomed the shorter walk from the train. Several shopkeepers in the square told the local paper that they now saw fewer customers after six. The council has agreed to count pedestrians at both sites before deciding whether to keep the change.",
+          "options": [
+            "To confirm that all shops close at six",
+            "To choose the cheapest bus fare",
+            "To gather evidence about movement at both locations",
+            "To find seats for rail passengers",
+            "To measure how many trains run late"
+          ],
+          "correct": 2,
+          "explanation": "The counts will supplement the passenger survey and shopkeepers’ observations before the decision."
+        },
+        {
+          "id": "reading-05",
+          "topic": "Figurative language",
+          "level": "Medium",
+          "prompt": "In the grandmother’s question, what does the place where the wind ‘hid’ refer to?",
+          "stimulus": "When I first mapped my grandmother’s orchard, I measured each row twice and gave every tree a number. She looked at my neat drawing and asked where the wind hid on cold mornings. I thought she was teasing me. Later, when the frost silvered every branch except those behind the stone wall, I took a pencil out and drew the wall.",
+          "options": [
+            "A location with the most fallen leaves",
+            "A tree missing from the first row",
+            "A part of the orchard sheltered from the wind",
+            "A corner where tools were stored",
+            "A fault in the measuring instrument"
+          ],
+          "correct": 2,
+          "explanation": "The branches protected by the wall escape the frost, revealing the sheltered area her question pointed to."
+        },
+        {
+          "id": "reading-06",
+          "topic": "Narrative development",
+          "level": "Medium",
+          "prompt": "What changes between the narrator’s first drawing and the final action?",
+          "stimulus": "When I first mapped my grandmother’s orchard, I measured each row twice and gave every tree a number. She looked at my neat drawing and asked where the wind hid on cold mornings. I thought she was teasing me. Later, when the frost silvered every branch except those behind the stone wall, I took a pencil out and drew the wall.",
+          "options": [
+            "The map gains a feature that helps explain conditions in the orchard.",
+            "The narrator decides to stop recording tree positions.",
+            "The narrator discovers that every measurement was incorrect.",
+            "The number of trees behind the wall increases.",
+            "The grandmother takes responsibility for measuring the rows."
+          ],
+          "correct": 0,
+          "explanation": "Adding the wall records a local influence on frost. The original map recorded positions but missed that relationship."
+        },
+        {
+          "id": "reading-07",
+          "topic": "Central idea",
+          "level": "Easy",
+          "prompt": "Which claim best captures the writer’s main point?",
+          "stimulus": "An archive can look complete because its shelves are full. Yet old letters from households with spare rooms and dry cupboards are more likely to survive than letters kept in leaking sheds. What appears to be the strongest voice of a period may simply be the voice whose paper stayed dry.",
+          "options": [
+            "Damp conditions improve the legibility of old paper.",
+            "A full archive contains letters from every household.",
+            "Preservation conditions influence which accounts reach us.",
+            "Researchers can infer a letter’s age from its storage space.",
+            "Most people in the past kept letters in sheds."
+          ],
+          "correct": 2,
+          "explanation": "The examples show how uneven survival can affect the apparent prominence of different voices."
+        },
+        {
+          "id": "reading-08",
+          "topic": "Word meaning in context",
+          "level": "Medium",
+          "prompt": "What does ‘voice’ mean in the final sentence?",
+          "stimulus": "An archive can look complete because its shelves are full. Yet old letters from households with spare rooms and dry cupboards are more likely to survive than letters kept in leaking sheds. What appears to be the strongest voice of a period may simply be the voice whose paper stayed dry.",
+          "options": [
+            "The loudness of a conversation",
+            "A person’s or group’s recorded perspective",
+            "An instruction from the archivist",
+            "A sound recording stored with a letter",
+            "The exact accent of the writer"
+          ],
+          "correct": 1,
+          "explanation": "Here a voice is the point of view that a surviving letter communicates to later readers."
+        },
+        {
+          "id": "reading-09",
+          "topic": "Sequence of events",
+          "level": "Easy",
+          "prompt": "What becomes audible to the players after the trolley passes?",
+          "stimulus": "As the rehearsal began, a delivery trolley rattled down the corridor. Lina raised a hand and the quartet stopped. When the rattle faded, she left her hand in the air for another moment. The other players began to hear the soft buzz of a lamp above them. Only then did she lower her hand, and this time their first note arrived together.",
+          "options": [
+            "Lina humming their starting note",
+            "Footsteps at the end of the corridor",
+            "A lamp making a quiet sound",
+            "The wheels of the trolley outside",
+            "A second quartet behind the door"
+          ],
+          "correct": 2,
+          "explanation": "The passage identifies a soft buzz from the lamp during the extra moment of waiting."
+        },
+        {
+          "id": "reading-10",
+          "topic": "Inference",
+          "level": "Medium",
+          "prompt": "Which interpretation of Lina’s extra pause has the strongest support?",
+          "stimulus": "As the rehearsal began, a delivery trolley rattled down the corridor. Lina raised a hand and the quartet stopped. When the rattle faded, she left her hand in the air for another moment. The other players began to hear the soft buzz of a lamp above them. Only then did she lower her hand, and this time their first note arrived together.",
+          "options": [
+            "She has forgotten the first note.",
+            "She intends to shorten the rehearsal.",
+            "She wants a member of the group to replace the lamp.",
+            "She gives the players time to listen together before beginning.",
+            "She expects the trolley to return."
+          ],
+          "correct": 3,
+          "explanation": "Their shared attention to the quiet room precedes a coordinated first note."
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "shortName": "Mathematics",
+      "minutes": 30,
+      "questions": [
+        {
+          "id": "math-01",
+          "topic": "Percentage change",
+          "level": "Easy",
+          "prompt": "A jacket costs €80. Its price rises by 25% and the new price is reduced by 20%. What is the final price?",
+          "options": [
+            "€80",
+            "€88",
+            "€76",
+            "€84",
+            "€100"
+          ],
+          "correct": 0,
+          "explanation": "The first change multiplies 80 by 1.25, giving 100. Multiplying by 0.80 then gives €80."
+        },
+        {
+          "id": "math-02",
+          "topic": "Linear equations",
+          "level": "Easy",
+          "prompt": "Which value of x satisfies the equation?",
+          "formula": "3(2x-2)=4x+4",
+          "options": [
+            "1",
+            "−1",
+            "3",
+            "−5",
+            "5"
+          ],
+          "correct": 4,
+          "explanation": "Expanding gives 6x − 6 = 4x + 4. Gathering like terms gives 2x = 10."
+        },
+        {
+          "id": "math-03",
+          "topic": "Coordinate geometry",
+          "level": "Easy",
+          "prompt": "What is the distance between A(−2, 1) and B(4, 9)?",
+          "options": [
+            "12",
+            "8",
+            "14",
+            "6",
+            "10"
+          ],
+          "correct": 4,
+          "explanation": "The horizontal and vertical differences are 6 and 8. The distance is the square root of 36 + 64, which is 10."
+        },
+        {
+          "id": "math-04",
+          "topic": "Quadratic inequalities",
+          "level": "Medium",
+          "prompt": "For which real values of x is the inequality true?",
+          "formula": "(x+3)(x-2)<0",
+          "options": [
+            "−2 < x < 3",
+            "−3 < x < 2",
+            "All real x",
+            "x < −3 or x > 2",
+            "x < −2 or x > 3"
+          ],
+          "correct": 1,
+          "explanation": "The factors have opposite signs precisely between their roots −3 and 2. Neither endpoint is included."
+        },
+        {
+          "id": "math-05",
+          "topic": "Coordinate geometry",
+          "level": "Medium",
+          "prompt": "Which equation describes the line through (2, 7) and (5, 1)?",
+          "options": [
+            "y = −2x + 11",
+            "y = −2x + 7",
+            "y = 2x + 3",
+            "y = 2x − 3",
+            "y = −3x + 13"
+          ],
+          "correct": 0,
+          "explanation": "The slope is (1 − 7)/(5 − 2) = −2. Substituting (2, 7) into y = −2x + b gives b = 11."
+        },
+        {
+          "id": "math-06",
+          "topic": "Similarity",
+          "level": "Medium",
+          "prompt": "Two similar triangles have corresponding sides of lengths 4 and 10. The smaller triangle has area 24. What is the larger area?",
+          "options": [
+            "60",
+            "240",
+            "144",
+            "96",
+            "150"
+          ],
+          "correct": 4,
+          "explanation": "The length scale is 10/4 = 2.5. Areas scale by its square, so 24 × 6.25 = 150."
+        },
+        {
+          "id": "math-07",
+          "topic": "Logarithms",
+          "level": "Medium",
+          "prompt": "Find x in the equation.",
+          "formula": "\\log_3(x-1)=2",
+          "options": [
+            "5",
+            "7",
+            "10",
+            "3",
+            "12"
+          ],
+          "correct": 2,
+          "explanation": "The equation means x − 1 = 3² = 9, so x = 10, which is in the logarithm’s domain."
+        },
+        {
+          "id": "math-08",
+          "topic": "Probability",
+          "level": "Medium",
+          "prompt": "A box contains four blue tiles and three green tiles. Two are drawn at random without replacement. What is the probability both are green?",
+          "options": [
+            "2/7",
+            "1/7",
+            "1/6",
+            "9/49",
+            "3/7"
+          ],
+          "correct": 1,
+          "explanation": "The chance of a green first tile is 3/7. The chance of another green tile is then 2/6. Their product is 1/7."
+        },
+        {
+          "id": "math-09",
+          "topic": "Functions",
+          "level": "Medium",
+          "prompt": "For the functions below, what is f(g(2))?",
+          "formula": "f(x)=2x+1,\\qquad g(x)=x^2+1",
+          "options": [
+            "25",
+            "19",
+            "7",
+            "11",
+            "5"
+          ],
+          "correct": 3,
+          "explanation": "First compute g(2) = 4 + 1 = 5, then f(5) = 10 + 1 = 11."
+        },
+        {
+          "id": "math-10",
+          "topic": "Combinatorics",
+          "level": "Medium",
+          "prompt": "A group has six members. How many different pairs can be chosen to represent the group if both representatives have the same role?",
+          "options": [
+            "30",
+            "18",
+            "15",
+            "36",
+            "12"
+          ],
+          "correct": 2,
+          "explanation": "There are 6 × 5 ordered choices. Each pair is counted twice, giving 6 × 5 / 2 = 15."
+        },
+        {
+          "id": "math-11",
+          "topic": "Statistics",
+          "level": "Easy",
+          "prompt": "The ordered list below has a median of 8. What is k?",
+          "formula": "2,\\ 4,\\ 7,\\ k,\\ 12,\\ 15",
+          "options": [
+            "10",
+            "7",
+            "8",
+            "6",
+            "9"
+          ],
+          "correct": 4,
+          "explanation": "The two central values are 7 and k. Their average is 8, so 7 + k = 16."
+        },
+        {
+          "id": "math-12",
+          "topic": "Systems of equations",
+          "level": "Medium",
+          "prompt": "The total cost of two notebooks and one pen is €7. One notebook and three pens cost €8. What is the price of one pen?",
+          "options": [
+            "€2.40",
+            "€2.60",
+            "€2.00",
+            "€1.80",
+            "€1.20"
+          ],
+          "correct": 3,
+          "explanation": "Write 2n + p = 7 and n + 3p = 8. Doubling the second equation and subtracting the first gives 5p = 9."
+        },
+        {
+          "id": "math-13",
+          "topic": "Polynomial roots",
+          "level": "Hard",
+          "prompt": "A monic quadratic has roots with sum 6 and product −7. Which expression is the quadratic?",
+          "options": [
+            "x² − 6x + 7",
+            "x² + 7x − 6",
+            "x² + 6x − 7",
+            "x² − 7x + 6",
+            "x² − 6x − 7"
+          ],
+          "correct": 4,
+          "explanation": "For roots a and b, (x − a)(x − b) expands to x² − (a + b)x + ab. The given values yield x² − 6x − 7."
+        },
+        {
+          "id": "math-14",
+          "topic": "Powers and roots",
+          "level": "Medium",
+          "prompt": "Which value equals the expression?",
+          "formula": "16^{3/4}",
+          "options": [
+            "16",
+            "4",
+            "6",
+            "2",
+            "8"
+          ],
+          "correct": 4,
+          "explanation": "The fourth root of 16 is 2, and 2 cubed is 8."
+        },
+        {
+          "id": "math-15",
+          "topic": "Solid geometry",
+          "level": "Medium",
+          "prompt": "A right circular cylinder has radius 3 cm and height 4 cm. Its volume equals that of a cone with the same radius. What is the cone’s height?",
+          "options": [
+            "8 cm",
+            "4/3 cm",
+            "12 cm",
+            "6 cm",
+            "9 cm"
+          ],
+          "correct": 2,
+          "explanation": "For equal base areas a cone has one third of a cylinder’s volume at equal height. Its height must therefore be 3 × 4 cm."
+        },
+        {
+          "id": "math-16",
+          "topic": "Linear equations",
+          "level": "Easy",
+          "prompt": "A study room charges a fixed booking fee and an hourly rate. If the total charge is €17, how many hours were booked?",
+          "formula": "C(h)=5+3h",
+          "options": [
+            "6 hours",
+            "2 hours",
+            "5 hours",
+            "3 hours",
+            "4 hours"
+          ],
+          "correct": 4,
+          "explanation": "Subtract the €5 fixed fee and divide the remaining €12 by €3 per hour."
+        },
+        {
+          "id": "math-17",
+          "topic": "Plane geometry",
+          "level": "Medium",
+          "prompt": "The diagram shows a triangular panel with a perpendicular height drawn to its base. What is its area?",
+          "image": {
+            "src": "/art/question-triangle.svg",
+            "alt": "A triangle with an 8 cm base and a dashed perpendicular height of 6 cm."
+          },
+          "options": [
+            "48 cm²",
+            "30 cm²",
+            "20 cm²",
+            "18 cm²",
+            "24 cm²"
+          ],
+          "correct": 4,
+          "explanation": "The base is 8 cm and its perpendicular height is 6 cm. The area is one half of 8 × 6 = 24 cm²."
+        }
+      ]
+    },
+    {
+      "id": "reasoning",
+      "name": "Reasoning on texts and data",
+      "shortName": "Reasoning",
+      "minutes": 30,
+      "questions": [
+        {
+          "id": "reasoning-01",
+          "topic": "Deductive reasoning",
+          "level": "Easy",
+          "prompt": "Every item in the red tray has a label. One item on the desk has no label. What follows?",
+          "options": [
+            "The desk item is in the tray.",
+            "The red tray is empty.",
+            "No item on the desk has a label.",
+            "Every labelled item is in the red tray.",
+            "The desk item is outside the red tray."
+          ],
+          "correct": 4,
+          "explanation": "Being in the red tray requires having a label. An unlabelled item fails that requirement."
+        },
+        {
+          "id": "reasoning-02",
+          "topic": "Interpreting tables",
+          "level": "Medium",
+          "prompt": "The table shows attendance in two workshops. Which statement about attendance rates is correct?",
+          "table": {
+            "headers": [
+              "Workshop",
+              "Registered",
+              "Attended"
+            ],
+            "rows": [
+              [
+                "North",
+                "24",
+                "18"
+              ],
+              [
+                "South",
+                "30",
+                "21"
+              ]
+            ]
+          },
+          "options": [
+            "North has a higher rate by 15 percentage points.",
+            "South has a higher rate by 15 percentage points.",
+            "The rates are equal.",
+            "North has a higher rate by 5 percentage points.",
+            "South has a higher rate by 5 percentage points."
+          ],
+          "correct": 3,
+          "explanation": "North’s rate is 18/24 = 75%. South’s is 21/30 = 70%. The difference is 5 percentage points."
+        },
+        {
+          "id": "reasoning-03",
+          "topic": "Necessary conditions",
+          "level": "Medium",
+          "prompt": "A rehearsal room can be opened only if a supervisor is present. A supervisor is present at noon. What can be concluded?",
+          "options": [
+            "The room must be closed at noon.",
+            "The room must be open at noon.",
+            "The presence condition is met, but the room may still be closed.",
+            "The room has been open since morning.",
+            "Only the supervisor can enter the room."
+          ],
+          "correct": 2,
+          "explanation": "‘Only if’ makes the supervisor’s presence necessary for opening. It does not guarantee that the room opens."
+        },
+        {
+          "id": "reasoning-04",
+          "topic": "Set reasoning",
+          "level": "Medium",
+          "prompt": "Of 36 students, 21 study Italian and 18 study German. Eight study both. How many study neither language?",
+          "options": [
+            "8",
+            "5",
+            "3",
+            "13",
+            "7"
+          ],
+          "correct": 1,
+          "explanation": "The number studying at least one of the two languages is 21 + 18 − 8 = 31. That leaves 36 − 31 = 5."
+        },
+        {
+          "id": "reasoning-05",
+          "topic": "Ratios",
+          "level": "Easy",
+          "prompt": "A display uses orange and purple tiles in a 3 to 5 ratio. There are 64 tiles in total. How many are orange?",
+          "options": [
+            "32",
+            "8",
+            "40",
+            "24",
+            "16"
+          ],
+          "correct": 3,
+          "explanation": "Each of the eight equal parts contains 64/8 = 8 tiles. Orange occupies three parts, or 24 tiles."
+        },
+        {
+          "id": "reasoning-06",
+          "topic": "Ordering constraints",
+          "level": "Medium",
+          "prompt": "Four people give talks. Amal speaks immediately before Bo. Chi speaks after Bo. Dev speaks first. Who must give the final talk?",
+          "options": [
+            "Dev",
+            "The order cannot be determined",
+            "Bo",
+            "Chi",
+            "Amal"
+          ],
+          "correct": 3,
+          "explanation": "Dev takes the first place. Amal and Bo must come next to leave a later place for Chi."
+        },
+        {
+          "id": "reasoning-07",
+          "topic": "Data interpretation",
+          "level": "Medium",
+          "prompt": "The graph gives cumulative visitors by hour. During which interval did the largest number of new visitors arrive?",
+          "graph": {
+            "xLabel": "Hour of day",
+            "yLabel": "Cumulative visitors",
+            "points": [
+              {
+                "x": 9,
+                "y": 0
+              },
+              {
+                "x": 10,
+                "y": 9
+              },
+              {
+                "x": 11,
+                "y": 26
+              },
+              {
+                "x": 12,
+                "y": 31
+              },
+              {
+                "x": 13,
+                "y": 44
+              }
+            ]
+          },
+          "options": [
+            "09:00–10:00",
+            "10:00–11:00",
+            "12:00–13:00",
+            "The increases are all equal.",
+            "11:00–12:00"
+          ],
+          "correct": 1,
+          "explanation": "The successive increases are 9, 17, 5 and 13. The largest increase is between 10:00 and 11:00."
+        },
+        {
+          "id": "reasoning-08",
+          "topic": "Logical negation",
+          "level": "Medium",
+          "prompt": "Which statement is the logical negation of ‘Every route has at least one bridge’?",
+          "options": [
+            "All routes have exactly one bridge.",
+            "There is a route with more than one bridge.",
+            "There is a route with no bridges.",
+            "No bridge belongs to any route.",
+            "At least one bridge is on every route."
+          ],
+          "correct": 2,
+          "explanation": "To disprove a claim about every route, it is enough to find a single route without any bridge."
+        },
+        {
+          "id": "reasoning-09",
+          "topic": "Quantitative modelling",
+          "level": "Medium",
+          "prompt": "An editor needs 540 printed pages. One printer produces 12 pages per minute and another produces 18. If both start together and run steadily, when will the job finish?",
+          "options": [
+            "18 minutes",
+            "30 minutes",
+            "45 minutes",
+            "20 minutes",
+            "24 minutes"
+          ],
+          "correct": 0,
+          "explanation": "Their combined rate is 30 pages per minute, so the required time is 540/30 = 18 minutes."
+        },
+        {
+          "id": "reasoning-10",
+          "topic": "Weighted averages",
+          "level": "Medium",
+          "prompt": "A morning group of 10 people averaged 12 points. An afternoon group of 20 averaged 15 points. What was the combined average?",
+          "options": [
+            "14",
+            "12.5",
+            "13.5",
+            "14.5",
+            "13"
+          ],
+          "correct": 0,
+          "explanation": "Total points are 10 × 12 + 20 × 15 = 420. Dividing by all 30 people gives 14."
+        },
+        {
+          "id": "reasoning-11",
+          "topic": "Counterexamples",
+          "level": "Easy",
+          "prompt": "A claim says that every whole number ending in 5 is divisible by 3. Which choice is a counterexample?",
+          "options": [
+            "105",
+            "15",
+            "75",
+            "25",
+            "45"
+          ],
+          "correct": 3,
+          "explanation": "25 ends in 5, but its digit sum is 7, so it is not divisible by 3. Each other option is a multiple of 3."
+        },
+        {
+          "id": "reasoning-12",
+          "topic": "Interpreting evidence",
+          "level": "Medium",
+          "prompt": "A voluntary online survey of a cinema’s members finds that most respondents prefer subtitles. Which conclusion is directly supported?",
+          "options": [
+            "Most people who answered this survey prefer subtitles.",
+            "The cinema has more members than local residents.",
+            "All members who prefer subtitles answered.",
+            "Subtitles caused people to become members.",
+            "Most residents of the town prefer subtitles."
+          ],
+          "correct": 0,
+          "explanation": "The result directly describes the respondents. There is no evidence that they represent other groups."
+        },
+        {
+          "id": "reasoning-13",
+          "topic": "Quantitative modelling",
+          "level": "Hard",
+          "prompt": "A hall sells adult tickets for €8 and student tickets for €5. It sold 40 tickets for €269. How many adult tickets were sold?",
+          "options": [
+            "20",
+            "27",
+            "13",
+            "17",
+            "23"
+          ],
+          "correct": 4,
+          "explanation": "If all tickets were student tickets, receipts would be €200. Each adult ticket adds €3, so 69/3 = 23 were adult tickets."
+        },
+        {
+          "id": "reasoning-14",
+          "topic": "Interpreting tables",
+          "level": "Medium",
+          "prompt": "The table lists direct rail services. A passenger must arrive by 10:00. Among the eligible trains, which has the shortest journey?",
+          "table": {
+            "headers": [
+              "Train",
+              "Departs",
+              "Arrives"
+            ],
+            "rows": [
+              [
+                "A",
+                "08:30",
+                "09:35"
+              ],
+              [
+                "B",
+                "08:48",
+                "09:49"
+              ],
+              [
+                "C",
+                "08:51",
+                "09:54"
+              ],
+              [
+                "D",
+                "09:15",
+                "10:05"
+              ],
+              [
+                "E",
+                "09:04",
+                "09:59"
+              ]
+            ]
+          },
+          "options": [
+            "B",
+            "C",
+            "E",
+            "D",
+            "A"
+          ],
+          "correct": 2,
+          "explanation": "A, B, C and E arrive on time. Their journeys last 65, 61, 63 and 55 minutes respectively. D arrives too late."
+        },
+        {
+          "id": "reasoning-15",
+          "topic": "Deductive reasoning",
+          "level": "Hard",
+          "prompt": "Exactly one of two cupboards contains a spare key. The left label says ‘The key is on the right.’ The right label says ‘Both cupboards contain keys.’ Exactly one label is true. Where is the spare key?",
+          "options": [
+            "In neither cupboard",
+            "In both cupboards",
+            "Either cupboard is possible",
+            "In the left cupboard",
+            "In the right cupboard"
+          ],
+          "correct": 4,
+          "explanation": "The right label contradicts the premise that exactly one cupboard has a key. The left label must therefore be true."
+        },
+        {
+          "id": "reasoning-16",
+          "topic": "Interpreting tables",
+          "level": "Easy",
+          "prompt": "The table lists bicycles hired in the morning and afternoon. On which day was the increase from morning to afternoon greatest?",
+          "table": {
+            "headers": [
+              "Day",
+              "Morning",
+              "Afternoon"
+            ],
+            "rows": [
+              [
+                "Monday",
+                "11",
+                "14"
+              ],
+              [
+                "Tuesday",
+                "10",
+                "18"
+              ],
+              [
+                "Wednesday",
+                "17",
+                "21"
+              ],
+              [
+                "Thursday",
+                "8",
+                "19"
+              ],
+              [
+                "Friday",
+                "14",
+                "20"
+              ]
+            ]
+          },
+          "options": [
+            "Wednesday",
+            "Tuesday",
+            "Thursday",
+            "Monday",
+            "Friday"
+          ],
+          "correct": 2,
+          "explanation": "Subtracting morning hires from afternoon hires gives 3, 8, 4, 11 and 6. Thursday has the largest increase."
+        },
+        {
+          "id": "reasoning-17",
+          "topic": "Deductive reasoning",
+          "level": "Medium",
+          "prompt": "Every student with a blue badge may use the reading room. Noor may use the reading room. Which statement must be true?",
+          "options": [
+            "Noor has no badge.",
+            "Noor is currently in the room.",
+            "Noor has a blue badge.",
+            "Only students may use the room.",
+            "The rule alone does not establish Noor’s badge colour."
+          ],
+          "correct": 4,
+          "explanation": "The rule gives one sufficient condition for access. Other ways of obtaining permission are possible."
+        }
+      ]
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "shortName": "Biology",
+      "minutes": 20,
+      "questions": [
+        {
+          "id": "biology-01",
+          "topic": "Cell structure",
+          "level": "Easy",
+          "prompt": "Which structure in a leaf cell contains the membranes where light energy is captured for photosynthesis?",
+          "options": [
+            "Ribosome",
+            "Chloroplast",
+            "Nucleus",
+            "Cell wall",
+            "Central vacuole"
+          ],
+          "correct": 1,
+          "explanation": "Chloroplasts contain thylakoid membranes, where pigment molecules absorb light."
+        },
+        {
+          "id": "biology-02",
+          "topic": "Macromolecules",
+          "level": "Easy",
+          "prompt": "A chain of amino acids folds into a compact three-dimensional shape. Which class of biological molecule is described?",
+          "options": [
+            "Protein",
+            "Mineral salt",
+            "Nucleic acid",
+            "Carbohydrate",
+            "Lipid"
+          ],
+          "correct": 0,
+          "explanation": "Proteins are made of one or more polypeptide chains; each chain consists of amino acids joined by peptide bonds."
+        },
+        {
+          "id": "biology-03",
+          "topic": "Membrane transport",
+          "level": "Medium",
+          "prompt": "A membrane separates two sugar solutions at equal pressure. It lets water through but blocks sugar. Which net movement is expected at first?",
+          "options": [
+            "Sugar moves towards the more dilute solution.",
+            "Water moves towards the more concentrated sugar solution.",
+            "Sugar moves towards the more concentrated solution.",
+            "Water moves towards the more dilute sugar solution.",
+            "All water movement stops."
+          ],
+          "correct": 1,
+          "explanation": "Osmosis produces a net movement of water towards the side with the higher concentration of non-permeating solute."
+        },
+        {
+          "id": "biology-04",
+          "topic": "Inheritance",
+          "level": "Medium",
+          "prompt": "In a plant, purple flowers result from a dominant allele P. A Pp plant is crossed with a pp plant. What fraction of offspring is expected to have purple flowers?",
+          "options": [
+            "One quarter",
+            "None",
+            "All",
+            "Three quarters",
+            "One half"
+          ],
+          "correct": 4,
+          "explanation": "The Pp parent supplies P or p with equal probability, while the pp parent always supplies p. Half the offspring are expected to be Pp."
+        },
+        {
+          "id": "biology-05",
+          "topic": "Cell division",
+          "level": "Easy",
+          "prompt": "A cell has six chromosomes before its DNA is copied. After ordinary mitosis and cell division, how many chromosomes does each daughter cell contain?",
+          "options": [
+            "Three",
+            "Twelve",
+            "Six",
+            "Twenty-four",
+            "Eighteen"
+          ],
+          "correct": 2,
+          "explanation": "Mitosis separates the copied chromosomes into two equivalent sets. Each daughter cell receives the original number of six."
+        },
+        {
+          "id": "biology-06",
+          "topic": "Ecological interactions",
+          "level": "Easy",
+          "prompt": "A flower provides nectar to an insect, which carries pollen to another flower of the same species. Assuming both organisms benefit, what is this relationship?",
+          "options": [
+            "Mutualism",
+            "Commensalism",
+            "Predation",
+            "Parasitism",
+            "Competition"
+          ],
+          "correct": 0,
+          "explanation": "Mutualism is an interaction in which both partners benefit. Here one gains food and the other gains pollen transfer."
+        },
+        {
+          "id": "biology-07",
+          "topic": "Animal physiology",
+          "level": "Medium",
+          "prompt": "Which feature of the walls of lung alveoli most directly reduces the distance oxygen must diffuse to reach the blood?",
+          "options": [
+            "A thin layer of flattened cells",
+            "A thick layer of cartilage",
+            "Large amounts of stored fat",
+            "A ring of skeletal muscle",
+            "A covering of mineral crystals"
+          ],
+          "correct": 0,
+          "explanation": "The thin, flattened epithelial lining provides a short diffusion path between the air and adjacent capillaries."
+        },
+        {
+          "id": "biology-08",
+          "topic": "Plant structure",
+          "level": "Easy",
+          "prompt": "Which plant tissue conducts most water absorbed by roots upwards to leaves?",
+          "options": [
+            "Phloem",
+            "Epidermis",
+            "Petal tissue",
+            "Pollen",
+            "Xylem"
+          ],
+          "correct": 4,
+          "explanation": "Xylem vessels conduct water and dissolved minerals from the root system towards the shoot."
+        },
+        {
+          "id": "biology-09",
+          "topic": "Ecosystem energy",
+          "level": "Medium",
+          "prompt": "In a meadow, grasses store 40,000 kJ of energy. If 8% of that amount reaches grazing animals and 10% of the grazers’ amount reaches their predators, how much reaches the predators?",
+          "options": [
+            "32 kJ",
+            "400 kJ",
+            "320 kJ",
+            "4,000 kJ",
+            "3,200 kJ"
+          ],
+          "correct": 2,
+          "explanation": "The grazers receive 40,000 × 0.08 = 3,200 kJ. The predators receive 10% of 3,200 kJ, or 320 kJ."
+        },
+        {
+          "id": "biology-10",
+          "topic": "Cell biology",
+          "level": "Medium",
+          "prompt": "Which pair correctly matches a cell structure with its principal role?",
+          "options": [
+            "Golgi apparatus — copying all nuclear DNA",
+            "Cytoskeleton — producing light energy",
+            "Lysosome — storing hereditary information",
+            "Ribosome — assembling amino acids into proteins",
+            "Cell membrane — making chromosomes"
+          ],
+          "correct": 3,
+          "explanation": "Ribosomes join amino acids in the order specified by a messenger RNA during translation."
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "shortName": "Chemistry",
+      "minutes": 20,
+      "questions": [
+        {
+          "id": "chemistry-01",
+          "topic": "Atomic structure",
+          "level": "Easy",
+          "prompt": "A neutral isotope has atomic number 12 and mass number 25. How many neutrons does one atom contain?",
+          "options": [
+            "13",
+            "12",
+            "11",
+            "37",
+            "25"
+          ],
+          "correct": 0,
+          "explanation": "The mass number counts protons and neutrons. Subtracting the 12 protons from 25 leaves 13 neutrons."
+        },
+        {
+          "id": "chemistry-02",
+          "topic": "Mixtures",
+          "level": "Easy",
+          "prompt": "Which sample is a homogeneous mixture at room temperature?",
+          "options": [
+            "Sand in water",
+            "A bowl of differently coloured beads",
+            "Iron filings mixed with rice",
+            "Ice cubes in liquid water",
+            "Salt fully dissolved in water"
+          ],
+          "correct": 4,
+          "explanation": "A fully dissolved salt solution has uniform composition at the scale of observation and contains more than one substance."
+        },
+        {
+          "id": "chemistry-03",
+          "topic": "Stoichiometry",
+          "level": "Medium",
+          "prompt": "A sample contains 18 g of water. Use a molar mass of 18 g/mol. How many moles of hydrogen atoms does it contain?",
+          "options": [
+            "18 mol",
+            "2 mol",
+            "9 mol",
+            "1 mol",
+            "0.5 mol"
+          ],
+          "correct": 1,
+          "explanation": "The sample contains 1 mol of H₂O. Each water molecule contains two hydrogen atoms, giving 2 mol of hydrogen atoms."
+        },
+        {
+          "id": "chemistry-04",
+          "topic": "Concentration",
+          "level": "Medium",
+          "prompt": "A solution contains 0.12 mol of solute in a total volume of 300 mL. What is its concentration?",
+          "options": [
+            "4.00 mol/L",
+            "0.40 mol/L",
+            "0.04 mol/L",
+            "2.50 mol/L",
+            "0.036 mol/L"
+          ],
+          "correct": 1,
+          "explanation": "Convert 300 mL to 0.300 L. The concentration is 0.12/0.300 = 0.40 mol/L."
+        },
+        {
+          "id": "chemistry-05",
+          "topic": "Chemical bonding",
+          "level": "Easy",
+          "prompt": "Which description best characterises a covalent bond?",
+          "options": [
+            "Sharing of electron pairs between atoms",
+            "Transfer of whole nuclei",
+            "Attraction between neighbouring magnets",
+            "Removal of all electrons from one atom",
+            "Mixing of two liquids"
+          ],
+          "correct": 0,
+          "explanation": "A covalent bond involves shared electron density, often represented by a shared pair of electrons."
+        },
+        {
+          "id": "chemistry-06",
+          "topic": "Thermochemistry",
+          "level": "Medium",
+          "prompt": "Ice melts at its melting point. Which statement describes the energy exchange of the ice as it melts?",
+          "options": [
+            "It absorbs heat while its temperature stays constant.",
+            "It releases heat while warming.",
+            "It absorbs no energy because its temperature is constant.",
+            "It converts all its mass into energy.",
+            "It releases heat while its temperature stays constant."
+          ],
+          "correct": 0,
+          "explanation": "At the melting point, added heat changes the phase. For a pure sample at constant pressure, its temperature is steady during melting."
+        },
+        {
+          "id": "chemistry-07",
+          "topic": "Acids and bases",
+          "level": "Medium",
+          "prompt": "A solution’s pH decreases from 6 to 4. By what factor does its hydrogen ion activity increase?",
+          "options": [
+            "2",
+            "4",
+            "1,000",
+            "100",
+            "10"
+          ],
+          "correct": 3,
+          "explanation": "A one-unit pH decrease corresponds to a tenfold increase in hydrogen ion activity. Two units give 10² = 100."
+        },
+        {
+          "id": "chemistry-08",
+          "topic": "Organic chemistry",
+          "level": "Easy",
+          "prompt": "Which functional group identifies an alcohol when attached to a saturated carbon atom?",
+          "options": [
+            "Ether linkage (–O–)",
+            "Hydroxyl (–OH)",
+            "Carbonyl within a chain (>C=O)",
+            "Aldehyde (–CHO)",
+            "Carboxyl (–COOH)"
+          ],
+          "correct": 1,
+          "explanation": "An alcohol contains a hydroxyl group attached to a saturated carbon atom."
+        },
+        {
+          "id": "chemistry-09",
+          "topic": "Ideal gases",
+          "level": "Medium",
+          "prompt": "A fixed amount of an ideal gas occupies 2.0 L at 300 K. What is its volume at 450 K if pressure is constant?",
+          "options": [
+            "2.5 L",
+            "3.0 L",
+            "4.0 L",
+            "2.0 L",
+            "1.3 L"
+          ],
+          "correct": 1,
+          "explanation": "At constant pressure the volume is proportional to absolute temperature. The new volume is 2.0 × 450/300 = 3.0 L."
+        },
+        {
+          "id": "chemistry-10",
+          "topic": "Periodic trends",
+          "level": "Easy",
+          "prompt": "Which element is in the same group of the periodic table as magnesium?",
+          "options": [
+            "Sodium",
+            "Aluminium",
+            "Potassium",
+            "Silicon",
+            "Calcium"
+          ],
+          "correct": 4,
+          "explanation": "Magnesium and calcium belong to Group 2 and have two outer-shell electrons in their neutral ground states."
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "shortName": "Physics",
+      "minutes": 10,
+      "questions": [
+        {
+          "id": "physics-01",
+          "topic": "Kinematics",
+          "level": "Medium",
+          "prompt": "The graph shows the speed of a cart moving in a straight line without reversing. Its speed varies linearly between the plotted points. How far does it travel in the first four seconds?",
+          "graph": {
+            "xLabel": "Time (s)",
+            "yLabel": "Speed (m/s)",
+            "points": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 2,
+                "y": 2
+              },
+              {
+                "x": 4,
+                "y": 4
+              }
+            ]
+          },
+          "options": [
+            "12 m",
+            "8 m",
+            "16 m",
+            "4 m",
+            "24 m"
+          ],
+          "correct": 1,
+          "explanation": "Distance is the area below the speed–time graph. The triangle has base 4 s and height 4 m/s, giving 8 m."
+        },
+        {
+          "id": "physics-02",
+          "topic": "Forces",
+          "level": "Easy",
+          "prompt": "A constant net force of 9 N acts on a 3 kg cart. What is the magnitude of the cart’s acceleration?",
+          "options": [
+            "12 m/s²",
+            "0.33 m/s²",
+            "6 m/s²",
+            "27 m/s²",
+            "3 m/s²"
+          ],
+          "correct": 4,
+          "explanation": "Newton’s second law gives acceleration as net force divided by mass, so a = 9/3 = 3 m/s²."
+        },
+        {
+          "id": "physics-03",
+          "topic": "Electrical circuits",
+          "level": "Easy",
+          "prompt": "A 12 Ω resistor has a potential difference of 6 V across it. What current flows through it?",
+          "options": [
+            "2.0 A",
+            "18 A",
+            "0.50 A",
+            "72 A",
+            "6.0 A"
+          ],
+          "correct": 2,
+          "explanation": "Ohm’s law gives I = V/R = 6/12 = 0.50 A."
+        },
+        {
+          "id": "physics-04",
+          "topic": "Waves",
+          "level": "Medium",
+          "prompt": "A sound wave has frequency 425 Hz and travels at 340 m/s. What is its wavelength?",
+          "options": [
+            "1.25 m",
+            "0.80 m",
+            "8.0 m",
+            "80 m",
+            "0.08 m"
+          ],
+          "correct": 1,
+          "explanation": "Wavelength equals wave speed divided by frequency. Here 340/425 = 0.80 m."
+        },
+        {
+          "id": "physics-05",
+          "topic": "Hydrostatics",
+          "level": "Medium",
+          "prompt": "A small sensor is lowered 0.50 m further into fresh water. Use a density of 1,000 kg/m³ and g = 10 m/s². By how much does the pressure increase?",
+          "options": [
+            "500 Pa",
+            "5,000 Pa",
+            "10,000 Pa",
+            "1,000 Pa",
+            "20,000 Pa"
+          ],
+          "correct": 1,
+          "explanation": "Pressure increases by density × gravitational acceleration × depth change = 1,000 × 10 × 0.50 = 5,000 Pa."
+        },
+        {
+          "id": "physics-06",
+          "topic": "Kinematics",
+          "level": "Easy",
+          "prompt": "An automated trolley moves along a straight track. According to the position–time graph, what is its average velocity over the full four seconds?",
+          "graph": {
+            "xLabel": "Time (s)",
+            "yLabel": "Position (m)",
+            "points": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 3
+              },
+              {
+                "x": 2,
+                "y": 5
+              },
+              {
+                "x": 3,
+                "y": 7
+              },
+              {
+                "x": 4,
+                "y": 9
+              }
+            ]
+          },
+          "options": [
+            "4 m/s",
+            "1 m/s",
+            "3 m/s",
+            "8 m/s",
+            "2 m/s"
+          ],
+          "correct": 4,
+          "explanation": "Position changes from 1 m to 9 m in 4 s. Average velocity is displacement divided by time, or 8/4 = 2 m/s."
+        },
+        {
+          "id": "physics-07",
+          "topic": "Energy and work",
+          "level": "Medium",
+          "prompt": "A 2 kg bag is lifted vertically by 1.5 m. Taking g = 10 m/s², what is the increase in gravitational potential energy?",
+          "options": [
+            "30 J",
+            "15 J",
+            "3 J",
+            "5 J",
+            "60 J"
+          ],
+          "correct": 0,
+          "explanation": "The gain is mass × gravitational acceleration × height, or 2 × 10 × 1.5 = 30 J."
+        }
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "id": "quick-check",
+      "title": "CEnT-S Quick Check",
+      "description": "A short timed sampler across mathematics, reasoning and physics. Work through six original questions and review each solution.",
+      "difficulty": "Introductory",
+      "access": "free",
+      "sections": [
+        {
+          "subjectId": "math",
+          "minutes": 4,
+          "questionIds": [
+            "math-16",
+            "math-17"
+          ]
+        },
+        {
+          "subjectId": "reasoning",
+          "minutes": 4,
+          "questionIds": [
+            "reasoning-16",
+            "reasoning-17"
+          ]
+        },
+        {
+          "subjectId": "physics",
+          "minutes": 4,
+          "questionIds": [
+            "physics-06",
+            "physics-07"
+          ]
+        }
+      ],
+      "scoring": {
+        "correct": 1,
+        "incorrect": -0.25,
+        "skipped": 0
+      },
+      "allowReviewWithinSection": true
+    },
+    {
+      "id": "full-rehearsal",
+      "title": "CEnT-S Full Rehearsal",
+      "description": "A full-length rehearsal across all six sections, with section timers and an individual review of every answer.",
+      "difficulty": "Mixed",
+      "access": "free",
+      "sections": [
+        {
+          "subjectId": "reading",
+          "minutes": 30,
+          "questionIds": [
+            "reading-01",
+            "reading-02",
+            "reading-03",
+            "reading-04",
+            "reading-05",
+            "reading-06",
+            "reading-07",
+            "reading-08",
+            "reading-09",
+            "reading-10"
+          ]
+        },
+        {
+          "subjectId": "math",
+          "minutes": 30,
+          "questionIds": [
+            "math-01",
+            "math-02",
+            "math-03",
+            "math-04",
+            "math-05",
+            "math-06",
+            "math-07",
+            "math-08",
+            "math-09",
+            "math-10",
+            "math-11",
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-15"
+          ]
+        },
+        {
+          "subjectId": "reasoning",
+          "minutes": 30,
+          "questionIds": [
+            "reasoning-01",
+            "reasoning-02",
+            "reasoning-03",
+            "reasoning-04",
+            "reasoning-05",
+            "reasoning-06",
+            "reasoning-07",
+            "reasoning-08",
+            "reasoning-09",
+            "reasoning-10",
+            "reasoning-11",
+            "reasoning-12",
+            "reasoning-13",
+            "reasoning-14",
+            "reasoning-15"
+          ]
+        },
+        {
+          "subjectId": "biology",
+          "minutes": 20,
+          "questionIds": [
+            "biology-01",
+            "biology-02",
+            "biology-03",
+            "biology-04",
+            "biology-05",
+            "biology-06",
+            "biology-07",
+            "biology-08",
+            "biology-09",
+            "biology-10"
+          ]
+        },
+        {
+          "subjectId": "chemistry",
+          "minutes": 20,
+          "questionIds": [
+            "chemistry-01",
+            "chemistry-02",
+            "chemistry-03",
+            "chemistry-04",
+            "chemistry-05",
+            "chemistry-06",
+            "chemistry-07",
+            "chemistry-08",
+            "chemistry-09",
+            "chemistry-10"
+          ]
+        },
+        {
+          "subjectId": "physics",
+          "minutes": 10,
+          "questionIds": [
+            "physics-01",
+            "physics-02",
+            "physics-03",
+            "physics-04",
+            "physics-05"
+          ]
+        }
+      ],
+      "scoring": {
+        "correct": 1,
+        "incorrect": -0.25,
+        "skipped": 0
+      },
+      "allowReviewWithinSection": true
+    }
+  ]
+}

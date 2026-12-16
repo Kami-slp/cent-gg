@@ -1,0 +1,13 @@
+node_modules
+.next
+.local
+.git
+.env*
+*.sqlite*
+*.tsbuildinfo
+*.log
+*.md
+test-results
+playwright-report
+tests
+playwright.config.ts

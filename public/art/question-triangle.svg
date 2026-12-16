@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" role="img" aria-labelledby="title description">
+  <title id="title">Triangle with a perpendicular height</title>
+  <desc id="description">A triangular panel has a horizontal base of 8 cm. A dashed segment from its upper vertex meets the base at a right angle and measures 6 cm.</desc>
+  <rect width="480" height="212" rx="12" fill="#152019"/>
+  <path d="M 75 158 L 190 28 L 400 158 Z" fill="#213828" stroke="#b9f568" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 190 28 V 158" stroke="#d0e1cd" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M 190 148 H 200 V 158" fill="none" stroke="#d0e1cd" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" font-size="18" fill="#f2f6ef">
+    <text x="202" y="105">6 cm</text>
+    <text x="237" y="186" text-anchor="middle">8 cm</text>
+  </g>
+</svg>
